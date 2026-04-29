@@ -1,0 +1,23 @@
+# Python virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Environment variables — NEVER push this
+.env
+
+# ChromaDB data
+chroma_db/
+
+# Subtitle temp files
+*.json3
+
+# VS Code
+.vscode/
+
+# Windows
+Thumbs.db
+desktop.ini
